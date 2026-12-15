@@ -27,11 +27,11 @@ Building modern web applications and exploring intelligent AI-powered systems.
 | **Development Tools** | Git, GitHub, VS Code, Postman |
 | **Cloud, DevOps & Deployment** | Docker, GitHub Actions, AWS, Vercel |
 | **Data Analytics** | Pandas, NumPy, Streamlit |
-
 ## Technology Stack
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,ts,js,html,css,nextjs,react,tailwind,nodejs,fastapi,postgres,github,git,docker,vercel,aws,vscode](https://skillicons.dev/icons?i=python,ts,js,html,css,nextjs,react,tailwind,nodejs,fastapi,postgres,github,git,docker,vercel,aws,vscode)" /> \</p>
-
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,ts,js,html,css,nextjs,react,tailwind,nodejs,fastapi,postgres,github,git,docker,vercel,aws,vscode" />
+</p>
 
 
 ## Industry Background & Credentials
