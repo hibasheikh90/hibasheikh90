@@ -1,4 +1,4 @@
-![Hiba Mansoor - Developer Banner](./github-banner.png)
+![Hiba Mansoor - Developer Banner](./github-banner.png.png)
 ---
 
 # 👩‍💻 About Me  
