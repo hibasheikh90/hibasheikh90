@@ -30,28 +30,26 @@ Building modern web applications and exploring intelligent AI-powered systems.
 ## Technology Stack
 
 <p>
-<img src="https://img.shields.io/badge/Next.js-151B1E?style=flat&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/React-151B1E?style=flat&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/TypeScript-151B1E?style=flat&logo=typescript&logoColor=3178C6" />
-<img src="https://img.shields.io/badge/JavaScript-151B1E?style=flat&logo=javascript&logoColor=F7DF1E" />
-<img src="https://img.shields.io/badge/Python-151B1E?style=flat&logo=python&logoColor=3776AB" />
-<img src="https://img.shields.io/badge/SQL-151B1E?style=flat&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-151B1E?style=flat&logo=fastapi&logoColor=009688" />
-<img src="https://img.shields.io/badge/Uvicorn-151B1E?style=flat" />
-<img src="https://img.shields.io/badge/Pydantic-151B1E?style=flat" />
-<img src="https://img.shields.io/badge/Node.js-151B1E?style=flat&logo=nodedotjs&logoColor=339933" />
-<img src="https://img.shields.io/badge/OpenAI_Agents-151B1E?style=flat&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/MCP-151B1E?style=flat" />
-<img src="https://img.shields.io/badge/RAG-151B1E?style=flat" />
-<img src="https://img.shields.io/badge/PostgreSQL-151B1E?style=flat&logo=postgresql&logoColor=4169E1" />
-<img src="https://img.shields.io/badge/Neon-151B1E?style=flat&logo=neon&logoColor=00E599" />
-<img src="https://img.shields.io/badge/Supabase-151B1E?style=flat&logo=supabase&logoColor=3ECF8E" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-151B1E?style=flat&logo=tailwindcss&logoColor=38BDF8" />
-<img src="https://img.shields.io/badge/Git-151B1E?style=flat&logo=git&logoColor=F05032" />
-<img src="https://img.shields.io/badge/GitHub-151B1E?style=flat&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-151B1E?style=flat&logo=docker&logoColor=2496ED" />
-<img src="https://img.shields.io/badge/Vercel-151B1E?style=flat&logo=vercel&logoColor=white" />
-<img src="https://img.shields.io/badge/Postman-151B1E?style=flat&logo=postman&logoColor=FF6C37" />
+<img src="https://img.shields.io/badge/Next.js-1B102B?style=flat&logo=nextdotjs&logoColor=C084FC" />
+<img src="https://img.shields.io/badge/React-1B102B?style=flat&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/TypeScript-1B102B?style=flat&logo=typescript&logoColor=8B9FFF" />
+<img src="https://img.shields.io/badge/JavaScript-1B102B?style=flat&logo=javascript&logoColor=F7DF1E" />
+<img src="https://img.shields.io/badge/Python-1B102B?style=flat&logo=python&logoColor=9B8CFF" />
+<img src="https://img.shields.io/badge/SQL-1B102B?style=flat&logo=postgresql&logoColor=C084FC" />
+<img src="https://img.shields.io/badge/FastAPI-1B102B?style=flat&logo=fastapi&logoColor=7CDBB5" />
+<img src="https://img.shields.io/badge/Node.js-1B102B?style=flat&logo=nodedotjs&logoColor=7CDBB5" />
+<img src="https://img.shields.io/badge/OpenAI-1B102B?style=flat&logo=openai&logoColor=C084FC" />
+<img src="https://img.shields.io/badge/MCP-1B102B?style=flat&logoColor=C084FC" />
+<img src="https://img.shields.io/badge/PostgreSQL-1B102B?style=flat&logo=postgresql&logoColor=8B9FFF" />
+<img src="https://img.shields.io/badge/Neon-1B102B?style=flat&logo=neon&logoColor=C084FC" />
+<img src="https://img.shields.io/badge/Supabase-1B102B?style=flat&logo=supabase&logoColor=7CDBB5" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-1B102B?style=flat&logo=tailwindcss&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Git-1B102B?style=flat&logo=git&logoColor=F05032" />
+<img src="https://img.shields.io/badge/GitHub-1B102B?style=flat&logo=github&logoColor=C084FC" />
+<img src="https://img.shields.io/badge/Docker-1B102B?style=flat&logo=docker&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Vercel-1B102B?style=flat&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/AWS-1B102B?style=flat&logo=amazonaws&logoColor=C084FC" />
+<img src="https://img.shields.io/badge/Postman-1B102B?style=flat&logo=postman&logoColor=FF8A65" />
 </p>
 ## Industry Background & Credentials
 
