@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="assets/github-banner.png" width="100%" alt="Hiba Mansoor - Developer Banner"/>
+</div>
 # Hi 👋, I'm Hiba Shiekh  
 🌐 Frontend Developer | Next.js Enthusiast | 📊 Management Student @ GIAIC | 🤖 Agentic AI Learner  
 
