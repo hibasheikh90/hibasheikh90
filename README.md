@@ -30,27 +30,45 @@ Building modern web applications and exploring intelligent AI-powered systems.
 ## Technology Stack
 
 <p>
-<img src="https://img.shields.io/badge/Next.js-15-000000?style=flat-square&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/React-19-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Uvicorn-4051B5?style=flat-square" />
-<img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenAI_Agents-412991?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/MCP-555555?style=flat-square" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black" />
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
+<img src="https://img.shields.io/badge/Next.js_15-263238?style=flat&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/React_19-263238?style=flat&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/TypeScript-263238?style=flat&logo=typescript&logoColor=3178C6" />
+<img src="https://img.shields.io/badge/JavaScript-263238?style=flat&logo=javascript&logoColor=F7DF1E" />
+<img src="https://img.shields.io/badge/Python-263238?style=flat&logo=python&logoColor=3776AB" />
+<img src="https://img.shields.io/badge/SQL-263238?style=flat&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-263238?style=flat&logo=fastapi&logoColor=009688" />
+<img src="https://img.shields.io/badge/Uvicorn-263238?style=flat" />
+<img src="https://img.shields.io/badge/Pydantic-263238?style=flat" />
+<img src="https://img.shields.io/badge/Node.js-263238?style=flat&logo=nodedotjs&logoColor=339933" />
+<img src="https://img.shields.io/badge/OpenAI_Agents-263238?style=flat&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/MCP-263238?style=flat" />
+<img src="https://img.shields.io/badge/Multi--Agent_Swarms-263238?style=flat" />
+<img src="https://img.shields.io/badge/Qdrant-263238?style=flat&logo=qdrant&logoColor=DC244C" />
+<img src="https://img.shields.io/badge/FastEmbed-263238?style=flat" />
+<img src="https://img.shields.io/badge/RAG-263238?style=flat" />
+<img src="https://img.shields.io/badge/PostgreSQL-263238?style=flat&logo=postgresql&logoColor=4169E1" />
+<img src="https://img.shields.io/badge/Neon_Postgres-263238?style=flat&logo=neon&logoColor=00E599" />
+<img src="https://img.shields.io/badge/Supabase-263238?style=flat&logo=supabase&logoColor=3ECF8E" />
+<img src="https://img.shields.io/badge/Prisma-263238?style=flat&logo=prisma&logoColor=white" />
+<img src="https://img.shields.io/badge/SQLAlchemy-263238?style=flat" />
+<img src="https://img.shields.io/badge/Alembic-263238?style=flat" />
+<img src="https://img.shields.io/badge/Zod-263238?style=flat" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-263238?style=flat&logo=tailwindcss&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Framer_Motion-263238?style=flat&logo=framer&logoColor=white" />
+<img src="https://img.shields.io/badge/Shadcn_UI-263238?style=flat" />
+<img src="https://img.shields.io/badge/React_Hook_Form-263238?style=flat" />
+<img src="https://img.shields.io/badge/JWT_Auth-263238?style=flat&logo=jsonwebtokens&logoColor=white" />
+<img src="https://img.shields.io/badge/NextAuth.js-263238?style=flat" />
+<img src="https://img.shields.io/badge/Better_Auth-263238?style=flat" />
+<img src="https://img.shields.io/badge/Streamlit-263238?style=flat&logo=streamlit&logoColor=FF4B4B" />
+<img src="https://img.shields.io/badge/Pandas-263238?style=flat&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-263238?style=flat&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-263238?style=flat&logo=docker&logoColor=2496ED" />
+<img src="https://img.shields.io/badge/AWS-263238?style=flat&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel-263238?style=flat&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub_Actions-263238?style=flat&logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-263238?style=flat&logo=git&logoColor=F05032" />
+<img src="https://img.shields.io/badge/GitHub-263238?style=flat&logo=github&logoColor=white" />
 </p>
 ## Industry Background & Credentials
 
