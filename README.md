@@ -95,10 +95,12 @@ AI-powered customer success automation using agent workflows and multiple integr
 
 ---
 
-<div align="center">
+## Contribution Graph
 
-### Contribution Graph
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hibasheikh90&bg_color=0d1117&color=c9d1d9&line=8957e5&point=bc8cff&area=true&hide_border=true" width="100%" />
+</p>
 
-*Keep building. Keep learning. Keep growing.*
-
-</div>
+<p align="center">
+  <i>Keep building. Keep learning. Keep growing.</i>
+</p>
