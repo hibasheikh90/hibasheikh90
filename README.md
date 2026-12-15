@@ -1,6 +1,4 @@
-<div align="center">
-  <img src="github-banner.png" width="100%" alt="Hiba Mansoor"/>
-</div>
+![Hiba Mansoor - Developer Banner](./github-banner.png)
 ---
 
 # 👩‍💻 About Me  
