@@ -30,7 +30,9 @@ Building modern web applications and exploring intelligent AI-powered systems.
 
 ## Technology Stack
 
-Python · TypeScript · JavaScript · SQL · HTML5 · CSS3 · Next.js · React · Tailwind CSS · FastAPI · Uvicorn · Pydantic · Node.js · OpenAI Agents SDK · MCP · Multi-Agent Systems · RAG · PostgreSQL · Neon · Supabase · pgvector · SQLAlchemy · JWT · NextAuth · Better Auth · Git · GitHub · Docker · GitHub Actions · AWS · Vercel · Postman
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,ts,js,html,css,nextjs,react,tailwind,nodejs,fastapi,postgres,github,git,docker,vercel,aws,vscode](https://skillicons.dev/icons?i=python,ts,js,html,css,nextjs,react,tailwind,nodejs,fastapi,postgres,github,git,docker,vercel,aws,vscode)" /> \</p>
+
+
 
 ## Industry Background & Credentials
 
