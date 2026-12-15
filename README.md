@@ -1,83 +1,99 @@
-![Hiba Mansoor - Developer Banner](./github-banner.png.png)
----
 
-# 👩‍💻 About Me  
+ <div align="center">
 
-Hi, I'm *Hiba Sheikh* — a passionate *Frontend Developer* currently learning and building projects with *HTML, CSS, JavaScript, TypeScript, React, and Next.js*.  
+<img src="./github-banner.png.png" width="100%" alt="Hiba Mansoor Developer Banner" />
 
-🌱 I’m focused on creating *modern, responsive, and user-friendly web applications* while continuously improving my skills.  
+# Hi, I'm Hiba Mansoor 👋
 
-💡 I’m eager to grow as a developer, explore *Agentic AI Development*, and contribute to real-world projects.  
+### Full Stack Developer | Agentic AI Enthusiast
 
-⚡ I enjoy problem-solving, learning new technologies, and turning ideas into reality.    
+Building modern web applications and exploring intelligent AI-powered solutions.
 
-⚡ *Fun Fact:* I love learning new things every day and believe consistency is the key to success!  
+[![GitHub](https://img.shields.io/badge/GitHub-hibasheikh90-181717?style=for-the-badge&logo=github)](https://github.com/hibasheikh90)
 
----
-##  Tech Stack
-
-### Frontend Development:
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40" style="margin-right: 10px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40" style="margin-right: 10px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" style="margin-right: 10px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40" 
-  10px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="40" height="40" style="margin-right: 10px;" />
-
-</p>
-
-### Backend & Scripting:
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40" style="margin-right: 10px;" />
-</p>
-
-
-### Tools & Technologies:
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40" style="margin-right: 10px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="40" height="40" style="margin-right: 10px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" width="40" height="40" style="margin-right: 10px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40" style="margin-right: 10px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/canva/canva-original.svg" alt="Canva" width="40" height="40" style="margin-right: 10px;" />
-   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg" alt="Vercel" width="40" height="40" style="margin-right: 10px;" />
-</p>
- 
+</div>
 
 ---
+
+## 👩‍💻 About Me
+
+I'm a developer passionate about building modern, responsive, and user-friendly applications.
+
+- 💻 Interested in Full Stack Development.
+- 🤖 Exploring Agentic AI and AI-powered systems.
+- 🚀 Building practical projects and improving my development skills.
+- 📚 Continuously learning new technologies and tools.
+- 🎯 Focused on creating useful solutions through technology.
+
 ---
 
-## 🌐 Connect With Me 
+## 🛠️ Technologies & Tools
 
+**Languages**
+- Python, TypeScript, JavaScript, SQL, HTML5, CSS3
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/hiba-sheikh-a437472b4/" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="40" width="40" />
-  </a>
-  <a href="https://x.com/HibaSheikh90" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="40" width="40" />
-  </a>
-  <a href="https://www.instagram.com/its.hiba_sheikh11/?next=%2F" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="40" width="40" />
-  </a>
-</p>
-<p align="center">
+**Frontend Development**
+- Next.js, React, Tailwind CSS
 
-📫 Reach me at  **hayasheikh109@gmail.com* .
+**Backend Development**
+- FastAPI, Node.js, Uvicorn, Pydantic
+
+**AI & Agentic AI**
+- OpenAI Agents SDK, MCP, Multi-Agent Systems, RAG
+
+**Databases**
+- PostgreSQL, Neon, Supabase, SQLAlchemy
+
+**Tools & Platforms**
+- Git, GitHub, VS Code, Postman, Docker, Vercel
+
 ---
 
-⭐ If you like my work, consider giving a star to my repositories! ⭐
-<!--
-*hibasheikh90/hibasheikh90* is a ✨ special ✨ repository because its README.md (this file) appears on your GitHub profile.
+## 🚀 Featured Projects
 
-Here are some ideas to get you started:
+### 1. Digital FTE Hackathon 0
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A project developed as part of the GIAIC Digital FTE Hackathon.
+
+[View Repository](https://github.com/hibasheikh90/Hackathon_0)
+
+### 2. Customer Success AI Employee — Hackathon 5
+
+An AI-powered customer success project involving agent workflows and integrations.
+
+**Technologies:** OpenAI Agents SDK, FastAPI, Next.js, PostgreSQL, Kafka, Gmail and Twilio WhatsApp.
+
+[View Repository](https://github.com/hibasheikh90/-Digital-FTE_hackathon5)
+
+---
+
+## 🏆 Achievements
+
+- 🥇 Completed Digital FTE Hackathon 0 — Gold and Platinum milestones.
+- 🤖 Participated in GIAIC Agentic AI learning and development.
+- 🏅 Certificate of Achievement — Digital Youth Hub.
+- 🌟 Ambassador of Digital Youth Hub, Governor House Sindh.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=hibasheikh90&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hibasheikh90&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+
+<img src="https://streak-stats.demolab.com?user=hibasheikh90&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 💜 Thanks for visiting my profile!
+
+*Learning, building, and growing one project at a time.*
+
+</div>
