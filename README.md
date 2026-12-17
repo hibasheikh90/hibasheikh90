@@ -51,7 +51,7 @@ Building modern web applications and exploring intelligent AI-powered systems.
 <img src="https://img.shields.io/badge/AWS-1B102B?style=flat&logo=amazonaws&logoColor=C084FC" />
 <img src="https://img.shields.io/badge/Postman-1B102B?style=flat&logo=postman&logoColor=FF8A65" />
 </p>
-## Industry Background & Credentials
+**Industry Background & Credentials**
 
 **Full Stack Developer & Agentic AI Developer | GIAIC**
 
@@ -59,14 +59,14 @@ Building modern web applications, AI-powered solutions, and autonomous AI agents
 
 - **Digital FTE Hackathon 0:** Gold & Platinum Milestone Achiever.
 - **Digital FTE Hackathon 5:** Developed an AI-powered Customer Success Employee.
-- **Digital Youth Hub:** Ambassador  Governor House Sindh, Prime Minister's Youth Programme.
-## Direct Inquiries
+- **Digital Youth Hub:** Ambassador — Governor House Sindh, Prime Minister's Youth Programme.
+**Direct Inquiries**
 
-**GitHub:** github.com/hibasheikh90
+- **GitHub:** [github.com/hibasheikh90](https://github.com/hibasheikh90)
+- **LinkedIn:** [linkedin.com/in/hiba-sheikh-a437472b4](https://www.linkedin.com/in/hiba-sheikh-a437472b4/)
+- Email: hayasheikh109@gmail.com
+- **Location:** Karachi, Pakistan
 
-**Location:** Karachi, Pakistan
-
-**Open to:** Junior Developer Roles · Software Development Internships · Remote Opportunities
 
 ## Pinned Projects
 
