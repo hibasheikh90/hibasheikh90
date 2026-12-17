@@ -60,11 +60,14 @@ Building modern web applications, AI-powered solutions, and autonomous AI agents
 - **Digital FTE Hackathon 0:** Gold & Platinum Milestone Achiever.
 - **Digital FTE Hackathon 5:** Developed an AI-powered Customer Success Employee.
 - **Digital Youth Hub:** Ambassador — Governor House Sindh, Prime Minister's Youth Programme.
+- 
 **Direct Inquiries**
+
 - **GitHub:** [github.com/hibasheikh90](https://github.com/hibasheikh90)
 - **LinkedIn:** [linkedin.com/in/hiba-sheikh-a437472b4](https://www.linkedin.com/in/hiba-sheikh-a437472b4/)
-- Email: hayasheikh109@gmail.com
+- **Email:** [hayasheikh109@gmail.com](mailto:hayasheikh109@gmail.com)
 - **Location:** Karachi, Pakistan
+- 
 
 
 ## Pinned Projects
