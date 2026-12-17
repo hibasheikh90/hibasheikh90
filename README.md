@@ -53,22 +53,13 @@ Building modern web applications and exploring intelligent AI-powered systems.
 </p>
 ## Industry Background & Credentials
 
-**GIAIC — Agentic AI & Development Learning (Present)**
+**Full Stack Developer & Agentic AI Developer | GIAIC**
 
-Learning and developing practical skills in Agentic AI, AI agents, and modern software development.
+Building modern web applications, AI-powered solutions, and autonomous AI agents using Next.js, TypeScript, Python, and OpenAI Agents SDK.
 
-**Digital FTE Hackathon 0**
-
-Completed Gold and Platinum milestones through project development and implementation.
-
-**Digital FTE Hackathon 5 — Customer Success AI Employee**
-
-Developed an AI-powered customer success project using OpenAI Agents SDK, FastAPI, Next.js, PostgreSQL, pgvector, Kafka, Gmail, and Twilio WhatsApp integration.
-
-**Digital Youth Hub — Ambassador**
-
-Certificate of Achievement and Ambassador recognition under Governor House Sindh, Prime Minister's Youth Programme — Quaid Ka Jawan.
-
+- **Digital FTE Hackathon 0:** Gold & Platinum Milestone Achiever.
+- **Digital FTE Hackathon 5:** Developed an AI-powered Customer Success Employee.
+- **Digital Youth Hub:** Ambassador  Governor House Sindh, Prime Minister's Youth Programme.
 ## Direct Inquiries
 
 **GitHub:** github.com/hibasheikh90
